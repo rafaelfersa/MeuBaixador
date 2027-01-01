@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+*.jks
+*.apk
+chave-*/
+senha.txt
+*.zip
+__pycache__/
+*.pyc
