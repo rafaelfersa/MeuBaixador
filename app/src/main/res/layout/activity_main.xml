@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:textSize="28sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="16sp"
+            android:text="Cole o link do vídeo ou use Compartilhar no YouTube ou no Instagram." />
+        <EditText android:id="@+id/link" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="56dp" android:layout_marginTop="24dp" android:hint="Link do vídeo"
+            android:inputType="textUri" android:maxLines="3" />
+        <Button android:id="@+id/colar" android:layout_width="match_parent" android:layout_height="56dp" android:text="Colar link" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="16sp"
+            android:text="Se o link for de stories, o app lista só os dessa pessoa. Você marca quais baixar — um ou vários, inclusive Melhores Amigos." />
+        <Spinner android:id="@+id/qualidade" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="8dp" android:entries="@array/qualidades" android:contentDescription="Qualidade" />
+        <Button android:id="@+id/baixar" android:layout_width="match_parent" android:layout_height="64dp"
+            android:layout_marginTop="8dp" android:text="Baixar" android:textSize="18sp" />
+        <ProgressBar android:id="@+id/progresso" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:max="100" android:visibility="gone" />
+        <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="16sp" android:textIsSelectable="true" />
+        <Button android:id="@+id/cancelar" android:layout_width="match_parent" android:layout_height="56dp"
+            android:text="Cancelar" android:visibility="gone" />
+        <Button android:id="@+id/sairInsta" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="24dp" android:text="Sair do Instagram neste app" android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>
